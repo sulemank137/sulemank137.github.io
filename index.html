@@ -3,13 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://sulemank137.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a0f'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%2362e6b0'%3ESK%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#070a0f">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sulemank137.github.io/">
+<meta property="og:title" content="Suleman Khan · AI Team Lead, WeGo Robotics">
+<meta property="og:description" content="Humanoid teleoperation, motion retargeting, imitation and reinforcement learning. WeGo Humanoid Studio, Studio Pro and Hoofer Lab.">
+<meta property="og:image" content="https://sulemank137.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Suleman Khan teleoperating a Unitree G1 humanoid">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Suleman Khan, Senior Researcher and AI Team Lead at WeGo Robotics. Humanoid teleoperation, imitation learning and reinforcement learning.">
 <title>Suleman Khan · WeGo Robotics</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#070a0f;--panel:#0c1118;--panel2:#101720;--text:#f2f5f7;--muted:#8d98a5;
+  --bg:#070a0f;--panel:#0c1118;--panel2:#101720;--text:#f2f5f7;--muted:#a7b1bc;
   --line:rgba(255,255,255,.10);--accent:#62e6b0;--accent2:#9a7cff;--max:1240px;
   --ease:cubic-bezier(.2,.8,.2,1);
 }
@@ -37,7 +49,7 @@ header.scrolled{background:rgba(7,10,15,.78);backdrop-filter:blur(18px);border-c
 .navlinks{display:flex;gap:28px}
 .navlinks a{font-size:13px;color:#aab3bd;transition:.25s}
 .navlinks a:hover{color:#fff}
-.nav-cta{border:1px solid var(--line);padding:10px 14px;border-radius:100px;font-size:12px;background:rgba(255,255,255,.02)}
+.nav-cta{white-space:nowrap;border:1px solid var(--line);padding:10px 14px;border-radius:100px;font-size:12px;background:rgba(255,255,255,.02)}
 
 /* hero */
 .hero{min-height:100vh;display:flex;align-items:center;position:relative;padding:130px 0 80px}
@@ -60,7 +72,7 @@ h1 em{font-style:normal;color:#707a85}
 .stat{padding:22px 18px 0 0;border-right:1px solid var(--line);margin-right:18px}
 .stat:last-child{border-right:0}
 .stat strong{display:block;font:500 34px/1 "Space Grotesk";letter-spacing:-.03em;margin:8px 0 6px}
-.stat span{font-size:12px;color:var(--muted);line-height:1.5;display:block}
+.stat span{font-size:13px;color:var(--muted);line-height:1.5;display:block}
 .stat strong span{display:inline;font:inherit;color:inherit}
 
 .portrait{position:relative;padding-top:24px;display:grid;place-items:center}
@@ -73,19 +85,19 @@ h1 em{font-style:normal;color:#707a85}
 .orb{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--accent);top:-5px;left:50%;margin-left:-4px;box-shadow:0 0 22px var(--accent)}
 .ring.r2 .orb{background:var(--accent2);box-shadow:0 0 22px var(--accent2);width:7px;height:7px;top:-4px}
 @keyframes spin{to{transform:rotate(360deg)}}
-.frame{position:relative;width:62%;aspect-ratio:3/4;z-index:2;border:1px solid rgba(255,255,255,.18);background:var(--panel);overflow:hidden;
+.frame{position:relative;width:80%;aspect-ratio:1;z-index:2;border:1px solid rgba(255,255,255,.18);background:var(--panel);overflow:hidden;
   box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 80px rgba(98,230,176,.06)}
-.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 15%;filter:saturate(.85) contrast(1.05)}
-.frame:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(7,10,15,.85),transparent 45%)}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.frame:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(7,10,15,.95),rgba(7,10,15,.6) 18%,transparent 42%)}
 .frame .tag{position:absolute;left:16px;bottom:16px;z-index:2}
+.frame .tag .mono{color:#d5dbe1}
 .frame .tag b{display:block;font:500 15px "Space Grotesk";letter-spacing:.02em}
 .frame .corner{position:absolute;width:14px;height:14px;border:1px solid var(--accent);z-index:2}
 .frame .c1{top:10px;left:10px;border-right:0;border-bottom:0}.frame .c2{top:10px;right:10px;border-left:0;border-bottom:0}
 .frame .c3{bottom:10px;left:10px;border-right:0;border-top:0}.frame .c4{bottom:10px;right:10px;border-left:0;border-top:0}
-.frame .live{position:absolute;top:16px;right:16px;z-index:2;display:flex;gap:8px;align-items:center}
 
 /* sections */
-section{padding:130px 0}
+section{padding:92px 0}
 .section-head{display:flex;justify-content:space-between;gap:30px;align-items:flex-end;margin-bottom:55px}
 .section-title{font:500 clamp(40px,6vw,76px)/.95 "Space Grotesk";letter-spacing:-.055em;margin:0}
 .section-intro{max-width:440px;color:var(--muted);line-height:1.7;font-size:14px}
@@ -94,14 +106,19 @@ section{padding:130px 0}
 /* work grid */
 .work-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
 .project{grid-column:span 6;border:1px solid var(--line);background:var(--panel);padding:24px;position:relative;overflow:hidden;display:flex;flex-direction:column;transition:.5s var(--ease)}
-.project.w7{grid-column:span 7}.project.w5{grid-column:span 5}.project.w4{grid-column:span 4}
+.group{grid-column:1/-1;font:500 22px "Space Grotesk";letter-spacing:-.02em;margin:0 0 4px}.group:not(:first-child){margin-top:34px}
+.more{display:inline-block;margin-top:16px;font-size:14px;color:var(--accent)}.more:hover{text-decoration:underline}
+.project.w12{grid-column:1/-1;display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:auto 1fr;column-gap:30px}
+.project.w12 .media{grid-row:1/3;margin:-24px 0 -24px -24px;aspect-ratio:auto;min-height:400px;border:0;border-right:1px solid var(--line)}.project.w12>.mono{grid-column:2;grid-row:1}.project.w12 .project-meta{grid-column:2;grid-row:2}
+.project.w12 .media video{object-fit:contain}.project.w12 h3{font-size:30px}
+.project.w4{grid-column:span 4}
 .project:hover{border-color:rgba(255,255,255,.25);transform:translateY(-4px)}
-.media{margin:18px -24px 22px;position:relative;aspect-ratio:16/9;background:#080c12;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.media{flex:1 0 auto;margin:18px -24px 22px;position:relative;aspect-ratio:16/9;background:#080c12;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .media video,.media img,.media iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
-.project.w5 .media{aspect-ratio:4/3}
+
 .media .scan{position:absolute;left:0;right:0;height:1px;background:var(--accent);opacity:.35;animation:scan 3.5s ease-in-out infinite;pointer-events:none}
 @keyframes scan{0%,100%{top:8%}50%{top:92%}}
-.media .cap{position:absolute;left:14px;bottom:12px;z-index:2;font:10px "DM Mono";letter-spacing:.08em;text-transform:uppercase;color:#cfd6dd;background:rgba(7,10,15,.6);padding:5px 8px;border:1px solid var(--line);backdrop-filter:blur(6px)}
+.media .cap{position:absolute;left:14px;bottom:12px;z-index:2;font:12px "DM Mono";letter-spacing:.08em;text-transform:uppercase;color:#cfd6dd;background:rgba(7,10,15,.6);padding:5px 8px;border:1px solid var(--line);backdrop-filter:blur(6px)}
 .yt{cursor:pointer}
 .yt img{filter:saturate(.8) brightness(.85);transition:.4s}
 .yt:hover img{filter:none;transform:scale(1.03)}
@@ -110,10 +127,17 @@ section{padding:130px 0}
 .yt .play i:after{content:"";border-left:16px solid var(--text);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
 .project-meta{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:auto}
 .project h3{font:500 25px "Space Grotesk";margin:6px 0 0;letter-spacing:-.02em}
-.project p{color:var(--muted);font-size:13px;line-height:1.65;margin:10px 0 0}
-.arrow{font-size:20px;color:var(--accent);flex:none}
+.project p{color:var(--muted);font-size:14px;line-height:1.65;margin:10px 0 0}
+.arrow{font-size:20px;color:var(--accent);flex:none;width:44px;height:44px;margin:-4px -8px 0 0;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;transition:.25s}
+.arrow:hover{border-color:var(--accent);background:rgba(98,230,176,.08)}
+.tile{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:24px;gap:18px;background:radial-gradient(circle at 80% 10%,rgba(98,230,176,.13),transparent 60%),#080c12}
+.tile strong{display:block;font:500 clamp(48px,4.6vw,60px)/1 "Space Grotesk";letter-spacing:-.05em}
+.tile div:first-child strong{color:var(--accent)}
+.tile span{display:block;margin-top:8px;font-size:14px;color:var(--muted);line-height:1.5}
+.menu-btn{display:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.chip{font:10px "DM Mono";letter-spacing:.06em;text-transform:uppercase;color:#b7c0c9;border:1px solid var(--line);padding:5px 8px;border-radius:999px}
+.chip{font:12px "DM Mono";letter-spacing:.06em;text-transform:uppercase;color:#b7c0c9;border:1px solid var(--line);padding:5px 8px;border-radius:999px}
 .chip.lead{color:var(--accent);border-color:rgba(98,230,176,.4)}
 .chip.co{color:var(--accent2);border-color:rgba(154,124,255,.4)}
 
@@ -122,12 +146,12 @@ section{padding:130px 0}
 .stack-item{padding:28px 20px 30px;border-right:1px solid var(--line);min-height:145px}
 .stack-item:last-child{border-right:0}
 .stack-item strong{display:block;font:500 24px "Space Grotesk";margin:10px 0 6px}
-.stack-item span{font-size:12px;color:var(--muted);display:block;line-height:1.6}
+.stack-item span{font-size:13px;color:var(--muted);display:block;line-height:1.6}
 .stack-item .chips{margin-top:16px}
 
 /* map */
-.map-wrap{border:1px solid var(--line);background:var(--panel);padding:45px;overflow:hidden}
-.map{position:relative;aspect-ratio:2/1;min-height:440px;background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);background-size:28px 28px}
+.map-wrap{border:1px solid var(--line);background:var(--panel);padding:30px;overflow:hidden;display:grid;grid-template-columns:1.7fr 1fr;gap:36px;align-items:center}
+.map{position:relative;min-height:420px;background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);background-size:28px 28px}
 .map svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
 .edge{fill:none;stroke:rgba(255,255,255,.16);stroke-width:1;transition:stroke .35s,stroke-width .35s}
 .edge.spoke{stroke-dasharray:3 7;animation:flow 1.6s linear infinite}
@@ -135,11 +159,11 @@ section{padding:130px 0}
 @keyframes flow{to{stroke-dashoffset:-20}}
 .pulse{position:absolute;left:0;top:0;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--accent);box-shadow:0 0 18px var(--accent),0 0 2px #fff;pointer-events:none;will-change:transform}
 .pulse:nth-of-type(2){background:var(--accent2);box-shadow:0 0 18px var(--accent2)}
-.map-node{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:135px;height:135px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;text-align:center;background:rgba(7,10,15,.88);backdrop-filter:blur(8px);transition:.35s var(--ease);cursor:pointer}
+.map-node{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:116px;height:116px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;text-align:center;background:rgba(7,10,15,.88);backdrop-filter:blur(8px);transition:.35s var(--ease);cursor:pointer}
 .map-node:hover,.map-node.on{border-color:var(--accent);transform:translate(-50%,-50%) scale(1.06);box-shadow:0 0 50px rgba(98,230,176,.10);background:rgba(98,230,176,.08)}
 .map-node b{display:block;font:500 16px "Space Grotesk"}
-.map-node small{display:block;color:var(--muted);font:10px "DM Mono";margin-top:6px}
-.map-core{width:160px;height:160px;border-color:rgba(98,230,176,.45);animation:breathe 3.6s ease-in-out infinite}
+.map-node small{display:block;color:var(--muted);font:11px "DM Mono";margin-top:6px}
+.map-core{width:132px;height:132px;border-color:rgba(98,230,176,.45);animation:breathe 3.6s ease-in-out infinite}
 @keyframes breathe{0%,100%{box-shadow:0 0 40px rgba(98,230,176,.08)}50%{box-shadow:0 0 90px rgba(98,230,176,.26)}}
 .map-note{margin-top:22px;min-height:48px;color:var(--muted);font-size:14px;line-height:1.7;max-width:720px}
 .map-note b{color:var(--text);font-weight:500}
@@ -157,26 +181,32 @@ section{padding:130px 0}
 .kpi{border-top:1px solid var(--line);padding-top:14px}
 .kpi strong{display:block;font:500 30px/1 "Space Grotesk";letter-spacing:-.03em;margin-bottom:6px}
 .kpi strong span{color:var(--accent)}
-.kpi span{font:10px "DM Mono";letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.5;display:block}
+.kpi span{font:12px "DM Mono";letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.5;display:block}
 .pubs{border-top:1px solid var(--line);margin-top:14px}
-.pub{display:grid;grid-template-columns:50px 1fr 160px;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:start}
+.pub{display:grid;grid-template-columns:50px 1fr 210px;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:start}
 .pub .n{font:12px "DM Mono";color:var(--accent)}
 .pub h4{font:500 17px/1.35 "Space Grotesk";margin:0 0 6px;letter-spacing:-.01em}
-.pub p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
-.pub .v{text-align:right;font:11px "DM Mono";letter-spacing:.05em;color:#8d98a5;line-height:1.6}
+.pub p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+.pub .v{text-align:right;font:12px "DM Mono";letter-spacing:.05em;color:var(--muted);line-height:1.6}
 .pub .v a{color:var(--accent)}
 
 /* project list */
-.yearblock{border-top:1px solid var(--line);padding-top:26px;margin-top:40px;display:grid;grid-template-columns:200px 1fr;gap:30px}
-.yearblock:first-of-type{margin-top:0}
-.ylabel strong{display:block;font:500 56px/.9 "Space Grotesk";letter-spacing:-.05em}
-.ylabel span{display:block;margin-top:12px;color:var(--muted);font-size:13px;line-height:1.6;max-width:170px}
+.yearblock{border-top:1px solid var(--line)}
+.yearblock:last-child{border-bottom:1px solid var(--line)}
+.ylabel{display:flex;align-items:center;gap:28px;padding:24px 0;cursor:pointer;list-style:none}
+.ylabel::-webkit-details-marker{display:none}
+.ylabel strong{font:500 48px/1 "Space Grotesk";letter-spacing:-.05em;min-width:118px}
+.ylabel span{color:var(--muted);font-size:14px;line-height:1.5}
+.ylabel .mono{margin-left:auto;white-space:nowrap;font-size:12px}
+.ylabel i{flex:none;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font:400 18px/1 Inter;color:var(--accent)}
+.ylabel i:before{content:"+"}.yearblock[open] .ylabel i:before{content:"–"}
+.ylabel:hover i{border-color:var(--accent)}
 .rows{display:flex;flex-direction:column}
 .row{display:grid;grid-template-columns:118px 1fr 160px;gap:22px;padding:22px 0;border-bottom:1px solid var(--line);align-items:start}
 .row:first-child{padding-top:4px}
-.row .when{font:11px "DM Mono";color:var(--accent);letter-spacing:.05em;line-height:1.6;padding-top:5px}
+.row .when{font:12px "DM Mono";color:var(--accent);letter-spacing:.05em;line-height:1.6;padding-top:5px}
 .row h3{font:500 19px/1.3 "Space Grotesk";margin:0 0 8px;letter-spacing:-.015em}
-.row p{margin:0;color:var(--muted);font-size:13px;line-height:1.65}
+.row p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
 .row .side{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
 .row .thumb{display:block;width:160px;aspect-ratio:16/9;border:1px solid var(--line);overflow:hidden;position:relative;background:#080c12;object-fit:cover;filter:saturate(.85)}
 .row .thumb img{width:100%;height:100%;object-fit:cover}
@@ -188,11 +218,11 @@ section{padding:130px 0}
 .t-row .year{font:12px "DM Mono";color:var(--accent);padding-top:6px;line-height:1.6}
 .t-row h3{font:500 22px "Space Grotesk";margin:0 0 4px;letter-spacing:-.015em}
 .t-row .org{color:#b7c0c9;font-size:13px;margin-bottom:12px}
-.t-row ul{margin:0;padding-left:16px;color:var(--muted);font-size:13px;line-height:1.7}
-.t-row .type{text-align:right;font:10px "DM Mono";color:#69737d;padding-top:8px}
+.t-row ul{margin:0;padding-left:16px;color:var(--muted);font-size:14px;line-height:1.7}
+.t-row .type{text-align:right;font:12px "DM Mono";color:#a7b1bc;padding-top:8px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
 .card ul.plain{margin:0;padding:0;list-style:none}
-.card ul.plain li{padding:12px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted);line-height:1.6}
+.card ul.plain li{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted);line-height:1.6}
 .card ul.plain li:last-child{border-bottom:0}
 .card ul.plain li b{color:var(--text);font-weight:500;display:block;font-family:"Space Grotesk";font-size:15px;margin-bottom:2px}
 
@@ -202,9 +232,10 @@ section{padding:130px 0}
 .contact h2 span{color:var(--accent)}
 .contact-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
 .contact-info{color:var(--muted);font-size:14px;line-height:1.8}
+.contact-who{display:flex;gap:18px;align-items:center}.contact-who img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 12%;border:1px solid var(--line)}
 .contact-info b{color:var(--text);font-weight:500}
 .contact-links{display:flex;gap:10px;flex-wrap:wrap}
-footer{padding:25px 0;border-top:1px solid var(--line);color:#69737d;font:10px "DM Mono"}
+footer{padding:25px 0;border-top:1px solid var(--line);color:#a7b1bc;font:12px "DM Mono"}
 footer .container{display:flex;justify-content:space-between;gap:20px}
 
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
@@ -212,12 +243,16 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
 .cursor{position:fixed;width:18px;height:18px;border:1px solid rgba(255,255,255,.45);border-radius:50%;pointer-events:none;z-index:100;transform:translate(-50%,-50%);transition:width .2s,height .2s,border-color .2s}
 
 @media(max-width:1000px){
-  .project.w7,.project.w5,.project.w4{grid-column:span 6}
-  .project:last-child:nth-child(odd){grid-column:1/-1}
+  .project.w4{grid-column:span 6}
+  .project:last-child{grid-column:1/-1}
 }
 @media(max-width:850px){
   .container{width:min(calc(100% - 32px),var(--max))}
-  .navlinks{display:none}
+  .menu-btn{display:block}a.nav-cta{display:none}
+  .stack-item{padding:24px 12px 26px}.stack-item strong{font-size:20px}
+  .navlinks{display:none;position:absolute;top:74px;left:0;right:0;flex-direction:column;gap:0;padding:6px 16px 14px;background:#070a0f;border-bottom:1px solid var(--line)}
+  header.open{background:#070a0f}header.open .navlinks{display:flex}
+  .navlinks a{padding:15px 0;font-size:15px;border-bottom:1px solid var(--line)}.navlinks a:last-child{border-bottom:0}
   .hero{padding-top:110px}
   .hero-grid{grid-template-columns:1fr;gap:40px}
   .portrait{order:-1;padding-top:0}
@@ -225,15 +260,16 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
   h1{font-size:clamp(56px,17vw,100px)}
   .stats{grid-template-columns:1fr 1fr}
   .stat:nth-child(2){border-right:0}.stat:nth-child(3),.stat:nth-child(4){border-top:1px solid var(--line);margin-top:18px}
-  section{padding:90px 0}
+  section{padding:64px 0}
   .section-head{display:block}.section-intro{margin-top:20px}
-  .project,.project.w7,.project.w5,.project.w4{grid-column:1/-1}
+  .project,.project.w6,.project.w4{grid-column:1/-1}
+  .project.w12{display:flex}.project.w12 .media{margin:18px -24px 22px;aspect-ratio:16/9;min-height:0;border:solid var(--line);border-width:1px 0}.project.w12 h3{font-size:25px}
   .stack{grid-template-columns:1fr 1fr}.stack-item:nth-child(2){border-right:0}.stack-item:nth-child(3),.stack-item:nth-child(4){border-top:1px solid var(--line)}
-  .map-wrap{padding:18px}.map{aspect-ratio:1/1.3;min-height:0}.map-node{width:86px;height:86px}.map-node b{font-size:12px}.map-node small{font-size:8px;margin-top:3px}.map-core{width:104px;height:104px}
+  .map-wrap{padding:18px;grid-template-columns:1fr;gap:0}.map{aspect-ratio:1/1.15;min-height:0}.map-node{width:92px;height:92px}.map-node b{font-size:12px}.map-node small{font-size:10px;letter-spacing:0;margin-top:3px}.map-core{width:104px;height:104px}
   .paper,.two{grid-template-columns:1fr}
   .kpis{grid-template-columns:1fr 1fr}
   .pub{grid-template-columns:40px 1fr}.pub .v{grid-column:2;text-align:left}
-  .yearblock{grid-template-columns:1fr;gap:18px}.ylabel span{max-width:none}
+  .ylabel{gap:6px 14px;flex-wrap:wrap}.ylabel strong{font-size:40px;min-width:0}.ylabel span{order:3;width:100%}.ylabel .mono{order:1;width:auto}.ylabel i{order:2}
   .row{grid-template-columns:1fr}.row .when{padding-top:0}.row .side{align-items:flex-start;flex-direction:row;flex-wrap:wrap}
   .t-row{grid-template-columns:1fr}.t-row .type{display:none}.t-row .year{padding-top:0}
   .contact-bottom,footer .container{display:block}.contact-links{margin-top:25px}
@@ -249,14 +285,14 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
 <header id="header">
   <div class="container nav">
     <a class="logo" href="#top">SULEMAN<span>.</span>KHAN</a>
-    <nav class="navlinks">
+    <nav class="navlinks" id="nav">
       <a href="#work" data-i18n="nav.work">WORK</a>
       <a href="#publications" data-i18n="nav.pubs">PUBLICATIONS</a>
       <a href="#projects" data-i18n="nav.projects">PROJECTS</a>
       <a href="#journey" data-i18n="nav.journey">JOURNEY</a>
       <a href="#contact" data-i18n="nav.contact">CONTACT</a>
     </nav>
-    <div style="display:flex;gap:8px"><button class="nav-cta" id="langBtn" aria-label="Switch language">한국어</button><a class="nav-cta" href="#contact" data-i18n="nav.cta">LET'S TALK ↗</a></div>
+    <div style="display:flex;gap:8px"><button class="nav-cta" id="langBtn" aria-label="Switch language">한국어</button><a class="nav-cta" href="#contact" data-i18n="nav.cta">LET'S TALK ↗</a><button class="nav-cta menu-btn" id="menuBtn" aria-controls="nav" aria-expanded="false" data-i18n="nav.menu">Menu</button></div>
   </div>
 </header>
 
@@ -267,9 +303,9 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
     <div class="reveal">
       <div class="eyebrow mono" data-i18n="hero.eyebrow"><span class="dot"></span> Humanoids · Robot learning · Yongin, Korea</div>
       <h1>SULEMAN<br><em>KHAN</em></h1>
-      <p class="hero-copy" data-i18n="hero.copy">I'm a <b>Senior Researcher and AI Team Lead at WeGo Robotics</b>. I work on humanoid teleoperation, motion retargeting, and imitation and reinforcement learning, and I lead development of <b>WeGo Humanoid Studio</b>.</p>
+      <p class="hero-copy" data-i18n="hero.copy">I'm a <b>Senior Researcher and AI Team Lead at WeGo Robotics</b>. I work on humanoid teleoperation, motion retargeting, and imitation and reinforcement learning, and I lead development of WeGo's robot software: <b>Humanoid Studio</b>, <b>Humanoid Studio Pro</b>, <b>Hoofer Lab</b>, <b>NERO Studio</b> and <b>UR Studio</b>.</p>
       <div class="hero-actions">
-        <a class="btn primary" href="#work" data-i18n="hero.b1">Selected work ↓</a>
+        <a class="btn primary" href="#work" data-i18n="hero.b1">Products ↓</a>
         <a class="btn" href="https://www.youtube.com/@wegorobotics" target="_blank" rel="noopener" data-i18n="hero.b2">WeGo on YouTube ↗</a>
         <a class="btn" href="https://github.com/sulemank137" target="_blank" rel="noopener">GitHub ↗</a>
         <a class="btn" href="https://www.linkedin.com/in/suleman-khan-251981178/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -289,8 +325,7 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
         <div class="ring r3"></div>
         <div class="frame">
           <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
-          <div class="live mono"><span class="dot"></span> Yongin · KST</div>
-          <img src="assets/headshot.jpg" alt="Suleman Khan" width="720" height="960">
+          <img src="assets/hero_g1.jpg" alt="Suleman Khan in a motion-capture suit, teleoperating a Unitree G1 humanoid" width="740" height="720">
           <div class="tag"><b>Suleman Khan</b><div class="mono" data-i18n="hero.role">Senior Researcher · AI Team Lead</div></div>
         </div>
       </div>
@@ -303,15 +338,83 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
   <div class="container">
     <div class="section-head reveal">
       <div>
-        <div class="mono" data-i18n="work.mono">01 / Selected work</div>
+        <div class="mono" data-i18n="work.mono">01 / Products and selected work</div>
         <h2 class="section-title" data-i18n="work.title">Recent<br>work</h2>
       </div>
-      <p class="section-intro" data-i18n="work.intro">Nine projects from 2025 and 2026. The videos are my own recordings or WeGo channel videos of my work. <b>LEAD</b> means I led the project; <b>CO-DEV</b> means I built it with a teammate who led.</p>
+      <p class="section-intro" data-i18n="work.intro">Five WeGo software products I lead, then open-source and robot work. The full list is under Projects.</p>
     </div>
 
     <div class="work-grid">
-      <article class="project w5 reveal">
-        <div class="mono" data-i18n="c8.mono">01 — OPEN SOURCE · 2026 · <span class="ac">LEAD</span></div>
+      <h3 class="group" data-i18n="g.prod">Products</h3>
+      <article class="project w12 reveal">
+        <div class="mono" data-i18n="c1.mono">01 — PRODUCT · 2026 · <span class="ac">LEAD</span></div>
+        <div class="media">
+          <video muted loop playsinline preload="metadata" poster="assets/studio_promo.jpg" data-autoplay><source src="assets/studio_promo.mp4" type="video/mp4"></video>
+          
+        </div>
+        <div class="project-meta"><div>
+          <h3>WeGo Humanoid Studio</h3>
+          <p data-i18n="c1.p">Software for humanoid teleoperation, demonstration recording and policy training (ACT, Diffusion). The operator wears a motion-capture suit or a VR headset (Meta Quest 3, PICO 4 Ultra) and drives the arms and hands of a Unitree G1, R1 or H2, with a live 3D preview. It supports five dexterous hands and has an open ZeroMQ API. Current version: 2.2.</p>
+          <div class="chips"><span class="chip">Motion retargeting</span><span class="chip">LeRobot</span><span class="chip">ACT · Diffusion</span><span class="chip">Unitree G1 · R1 · H2</span><span class="chip">ZeroMQ API</span></div>
+          <a class="more" href="https://manuals.wego-robotics.com/studio-guide-en/" target="_blank" rel="noopener" data-i18n="c1.g">User guide ↗</a>
+        </div><a class="arrow" href="https://www.youtube.com/watch?v=HyQ7y4xHsJo" target="_blank" rel="noopener" aria-label="Watch the Humanoid Studio film on YouTube">↗</a></div>
+      </article>
+
+      <article class="project w6 reveal">
+        <div class="mono" data-i18n="c10.mono">02 — PRODUCT · 2026 · <span class="ac">LEAD</span></div>
+        <a class="media" href="https://manuals.wego-robotics.com/studio-pro-guide-ko/" target="_blank" rel="noopener">
+          <img src="assets/studio_pro.jpg" alt="WeGo Humanoid Studio Pro teleoperation screen with a Unitree G1 preview" loading="lazy">
+        </a>
+        <div class="project-meta"><div>
+          <h3>WeGo Humanoid Studio Pro</h3>
+          <p data-i18n="c10.p">Whole-body version for the Unitree G1: 29 joints across legs, waist and arms, plus dexterous hands. A motion-capture suit or a PICO 4 headset with ankle trackers drives the robot, and the SONIC whole-body controller keeps it balanced. The same commands run in the simulator first, then on the robot. It also records data and trains ACT, Diffusion and SmolVLA policies.</p>
+          <div class="chips"><span class="chip">Whole-body teleop</span><span class="chip">SONIC</span><span class="chip">PICO VR</span><span class="chip">Unitree G1</span></div>
+          <a class="more" href="https://manuals.wego-robotics.com/studio-pro-guide-ko/" target="_blank" rel="noopener" data-i18n="c10.g">User guide (Korean) ↗</a>
+        </div><a class="arrow" href="https://manuals.wego-robotics.com/studio-pro-guide-ko/" target="_blank" rel="noopener" aria-label="Humanoid Studio Pro user guide">↗</a></div>
+      </article>
+
+      <article class="project w6 reveal">
+        <div class="mono" data-i18n="c9.mono">03 — PRODUCT · DEC 2026 · <span class="ac">LEAD</span></div>
+        <div class="media yt" data-id="hO3kCrRsZ5g">
+          <img src="assets/hoofer_card.jpg" alt="Simulated Unitree G1 and R1 dancing in WeGo Hoofer Lab">
+          <div class="play"><i></i></div><div class="cap" data-i18n="c9.cap">Promo film · simulated robots</div>
+        </div>
+        <div class="project-meta"><div>
+          <h3>WeGo Hoofer Lab</h3>
+          <p data-i18n="c9.p">Software that turns a dance video into humanoid robot motion for the Unitree G1 and R1 EDU. Eight steps run from conversion to the real robot, with 14 motion checks and 24 disturbance conditions in simulation. It grew out of my K-pop dance pipeline, which ran on a real G1 in September 2026. Release in preparation.</p>
+          <div class="chips"><span class="chip">Video → motion</span><span class="chip">Sim validation</span><span class="chip">Unitree G1 · R1 EDU</span></div>
+        </div><a class="arrow" href="https://www.youtube.com/watch?v=hO3kCrRsZ5g" target="_blank" rel="noopener" aria-label="Watch the Hoofer Lab film on YouTube">↗</a></div>
+      </article>
+
+      <article class="project w6 reveal">
+        <div class="mono" data-i18n="c11.mono">04 — PRODUCT · 2026 · <span class="ac">LEAD</span></div>
+        <a class="media" href="https://manuals.wego-robotics.com/nero-studio-en/" target="_blank" rel="noopener">
+          <img src="assets/nero_studio.jpg" alt="WeGo NERO Studio teleoperation screen with a live 3D robot view" loading="lazy">
+        </a>
+        <div class="project-meta"><div>
+          <h3>WeGo NERO Studio</h3>
+          <p data-i18n="c11.p">One window for a two-arm AgileX NERO robot: teleoperate both arms and hands from a VR headset, record demonstrations with three cameras, train ACT, Diffusion or SmolVLA policies, and run them on the robot. The operator can take over a running policy from VR to record corrections.</p>
+          <div class="chips"><span class="chip">VR teleop</span><span class="chip">AgileX NERO ×2</span><span class="chip">Revo2 hands</span><span class="chip">LeRobot</span></div>
+          <a class="more" href="https://manuals.wego-robotics.com/nero-studio-en/" target="_blank" rel="noopener" data-i18n="c1.g">User guide ↗</a>
+        </div><a class="arrow" href="https://manuals.wego-robotics.com/nero-studio-en/" target="_blank" rel="noopener" aria-label="NERO Studio user guide">↗</a></div>
+      </article>
+
+      <article class="project w6 reveal">
+        <div class="mono" data-i18n="c12.mono">05 — PRODUCT · NOV 2026 · <span class="ac">LEAD</span></div>
+        <div class="media">
+          <img src="assets/ur_studio.jpg" alt="Simulated view of two UR7e arms in WeGo UR Studio" loading="lazy">
+          <div class="cap" data-i18n="c12.cap">Simulation view · two UR7e arms</div>
+        </div>
+        <div class="project-meta"><div>
+          <h3>WeGo UR Studio</h3>
+          <p data-i18n="c12.p">Teleoperation software for two Universal Robots UR7e arms, each driven by a GELLO leader arm. Start moves are checked for collisions on a 3D model first, each robot follows its leader through a 250 Hz control loop, and a 100 Hz data API streams observations and actions for recording. Built for a client.</p>
+          <div class="chips"><span class="chip">UR7e ×2</span><span class="chip">GELLO</span><span class="chip">Collision check</span><span class="chip">Data API</span></div>
+        </div></div>
+      </article>
+
+      <h3 class="group" data-i18n="g.other">Open source and robot work</h3>
+      <article class="project w4 reveal">
+        <div class="mono" data-i18n="c8.mono">06 — OPEN SOURCE · 2026 · <span class="ac">LEAD</span></div>
         <a class="media" href="https://github.com/sulemank137/robostage" target="_blank" rel="noopener">
           <video muted loop playsinline preload="metadata" poster="assets/robostage.jpg" data-autoplay><source src="assets/robostage.mp4" type="video/mp4"></video>
           <div class="cap" data-i18n="c8.cap">GitHub · sulemank137/robostage · sim, 2x</div>
@@ -320,110 +423,30 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
           <h3>RoboStage</h3>
           <p data-i18n="c8.p">A humanoid simulation playground in MuJoCo where robots, stages, controllers and skills are plugins. In its kitchen mission Claude plans the task for a Unitree G1 and hands each step to NVIDIA Alpamayo (navigation), NVIDIA GEAR-SONIC (whole-body control) or a palm-force grasp skill; in run m6 the G1 carried two boxes to the fridge and set both down upright. Plugins also run RoboJuDo whole-body policies and XPolicyLab manipulation policies. Public on 15 Dec 2026.</p>
           <div class="chips"><span class="chip">Claude orchestration</span><span class="chip">MuJoCo</span><span class="chip">Plugins</span><span class="chip">Unitree G1</span></div>
-        </div><span class="arrow">↗</span></div>
+        </div><a class="arrow" href="https://github.com/sulemank137/robostage" target="_blank" rel="noopener" aria-label="RoboStage on GitHub">↗</a></div>
       </article>
 
-      <article class="project w7 reveal">
-        <div class="mono" data-i18n="c0.mono">02 — OPEN SOURCE · 2026 · <span class="ac">LEAD</span></div>
-        <a class="media" href="https://github.com/sulemank137/awesome-deployable-humanoid-wbc" target="_blank" rel="noopener">
-          <img src="assets/wbc_repo.jpg" alt="Awesome Deployable Humanoid WBC repository on GitHub" loading="lazy">
-          <div class="cap" data-i18n="c0.cap">GitHub · sulemank137/awesome-deployable-humanoid-wbc</div>
-        </a>
+      <article class="project w4 reveal">
+        <div class="mono" data-i18n="c0.mono">07 — OPEN SOURCE · 2026 · <span class="ac">LEAD</span></div>
+        <a class="media tile" href="https://github.com/sulemank137/awesome-deployable-humanoid-wbc" target="_blank" rel="noopener" data-i18n="c0.tile"><div><strong>137</strong><span>code repos checked by hand</span></div><div><strong>562</strong><span>papers reviewed</span></div></a>
         <div class="project-meta"><div>
           <h3>Awesome Deployable Humanoid WBC</h3>
           <p data-i18n="c0.p">A public list of humanoid whole-body-control papers that ship code, judged for deployment. I went through the 562 papers in the WBC section of a leading humanoid paper list and checked each of the 137 code repos against its paper and README: code licence, motion-data licence, real-robot evidence, training time and deploy files. Released on 2 Dec 2026.</p>
           <div class="chips"><span class="chip">Whole-body control</span><span class="chip">Open source</span><span class="chip">Licence audit</span><span class="chip">Sim-to-real</span></div>
-        </div><span class="arrow">↗</span></div>
+        </div><a class="arrow" href="https://github.com/sulemank137/awesome-deployable-humanoid-wbc" target="_blank" rel="noopener" aria-label="Awesome Deployable Humanoid WBC on GitHub">↗</a></div>
       </article>
 
-      <article class="project w5 reveal">
-        <div class="mono" data-i18n="c1.mono">03 — PRODUCT · 2026 · <span class="ac">LEAD</span></div>
-        <div class="media">
-          <video muted loop playsinline preload="metadata" poster="assets/studio_promo.jpg" data-autoplay><source src="assets/studio_promo.mp4" type="video/mp4"></video>
-          <div class="scan"></div><div class="cap" data-i18n="c1.cap">Promo film · WeGo Humanoid Studio 2.0</div>
-        </div>
-        <div class="project-meta"><div>
-          <h3>WeGo Humanoid Studio 2.0</h3>
-          <p data-i18n="c1.p">Software for humanoid teleoperation, demonstration recording and policy training (ACT, Diffusion). It drives a Unitree G1, R1 or H2 from a VDSuit with a live 3D preview and supports four dexterous hands. Version 2.0.4 was released on 30 Sep 2026, after an on-site install at a corporate R&amp;D institute.</p>
-          <div class="chips"><span class="chip">Motion retargeting</span><span class="chip">LeRobot</span><span class="chip">ACT · Diffusion</span><span class="chip">RH56F1 · Revo2 · Dex3</span><span class="chip">ZeroMQ API</span></div>
-        </div><span class="arrow">↗</span></div>
-      </article>
-
-      <article class="project w7 reveal">
-        <div class="mono" data-i18n="c2.mono">04 — MOTION TRANSFER · 2026 · <span class="ac">LEAD</span></div>
+      <article class="project w4 reveal">
+        <div class="mono" data-i18n="c2.mono">08 — MOTION TRANSFER · 2026 · <span class="ac">LEAD</span></div>
         <div class="media yt" data-id="3nASs-xmQX4">
-          <img src="assets/yt_3nASs-xmQX4.jpg" alt="Unitree G1 motion transfer" loading="lazy">
+          <img src="assets/g1_transfer.jpg" alt="Unitree G1 motion transfer" loading="lazy">
           <div class="play"><i></i></div><div class="cap" data-i18n="c2.cap">WeGo YouTube · Human → simulation → real robot</div>
         </div>
         <div class="project-meta"><div>
           <h3 data-i18n="c2.h">G1 motion transfer</h3>
           <p data-i18n="c2.p">Human reference motion retargeted to the Unitree G1, checked in simulation, then run on the robot.</p>
           <div class="chips"><span class="chip">Retargeting</span><span class="chip">Sim validation</span><span class="chip">Unitree G1</span></div>
-        </div><span class="arrow">↗</span></div>
-      </article>
-
-      <article class="project w5 reveal">
-        <div class="mono" data-i18n="c3.mono">05 — TELEOPERATION · 2026 · <span class="ac">LEAD</span></div>
-        <div class="media">
-          <video muted loop playsinline preload="metadata" poster="assets/g1_teleop_ball.jpg" data-autoplay><source src="assets/g1_teleop_ball.mp4" type="video/mp4"></video>
-          <div class="scan"></div><div class="cap" data-i18n="c3.cap">Lab footage · VDSuit → G1 + Inspire hands</div>
-        </div>
-        <div class="project-meta"><div>
-          <h3 data-i18n="c3.h">Whole-body teleop and dexterous retargeting</h3>
-          <p data-i18n="c3.p">Live VDSuit motion capture streamed to a G1 with an RL controller, tested sim-to-sim and sim-to-real for KROS. In April 2026 I reverse-engineered NVIDIA's GR00T whole-body-control pipeline to make live teleoperation stable. I also retargeted VD mHand Pro gloves to the Inspire RH56F1 hand for a corporate R&amp;D client.</p>
-          <div class="chips"><span class="chip">GR00T WBC</span><span class="chip">mink IK</span><span class="chip">Sim-to-real</span><span class="chip">mHand Pro</span></div>
-        </div><span class="arrow">↗</span></div>
-      </article>
-
-      <article class="project w7 reveal">
-        <div class="mono">06 — REAL2SIM2REAL · 2026 · <span class="ac">LEAD</span></div>
-        <div class="media">
-          <video muted loop playsinline preload="metadata" poster="assets/dance_promo.jpg" data-autoplay><source src="assets/dance_promo.mp4" type="video/mp4"></video>
-          <div class="scan"></div><div class="cap" data-i18n="c4.cap">Promo film · dance pipeline</div>
-        </div>
-        <div class="project-meta"><div>
-          <h3 data-i18n="c4.h">K-pop dance from one generated image</h3>
-          <p data-i18n="c4.p">A generated image became a 10-second dance video, then 3D human motion retargeted to the G1's 29 joints. The policy was trained with RL in 4,096 parallel simulations for 30,000 iterations, passed 10/10 checks in a second simulator, and then ran on the real robot. Each dance took about 3 hours of human work and 9 hours of GPU time.</p>
-          <div class="chips"><span class="chip">Video → motion</span><span class="chip">Retargeting</span><span class="chip">RL · sim-to-sim</span><span class="chip">Unitree G1</span></div>
-        </div><span class="arrow">↗</span></div>
-      </article>
-
-      <article class="project w4 reveal">
-        <div class="mono" data-i18n="c5.mono">07 — WHOLE-BODY CONTROL · 2026</div>
-        <div class="media yt" data-id="Km5gDLUtpM4">
-          <img src="assets/yt_Km5gDLUtpM4.jpg" alt="G1 retargeting and whole-body control" loading="lazy">
-          <div class="play"><i></i></div><div class="cap" data-i18n="c5.cap">WeGo YouTube · G1 retargeting &amp; WBC</div>
-        </div>
-        <div class="project-meta"><div>
-          <h3 data-i18n="c5.h">G1 retargeting and whole-body control</h3>
-          <p data-i18n="c5.p">Live motion retargeting with a whole-body controller on the Unitree G1, demonstrated at KRoC 2026.</p>
-        </div><span class="arrow">↗</span></div>
-      </article>
-
-      <article class="project w4 reveal">
-        <div class="mono" data-i18n="c6.mono">08 — INTERACTION · 2026 · <span class="ac">LEAD</span></div>
-        <div class="media">
-          <video muted loop playsinline preload="metadata" poster="assets/docent_gesture.jpg" data-autoplay><source src="assets/docent_gesture.mp4" type="video/mp4"></video>
-          <div class="scan"></div><div class="cap" data-i18n="c6.cap">Gesture library · G1 greeting, MuJoCo render</div>
-        </div>
-        <div class="project-meta"><div>
-          <h3 data-i18n="c6.h">Korean conversational docent robot</h3>
-          <p data-i18n="c6.p">Custom "WeGo" wake word, faster-whisper large-v3-turbo speech recognition, Claude with a local Kanana-1.5 fallback, RAG over company documents, and arm gestures timed to speech with mink IK. In simulation on 2 Oct 2026 it passed 88/88 synthetic end-to-end tests and 49 of 50 Korean test inputs, and detected barge-in within 0.57 s.</p>
-          <div class="chips"><span class="chip">STT · LLM · RAG · TTS</span><span class="chip">Wake word</span><span class="chip">mink IK</span></div>
-        </div><span class="arrow">↗</span></div>
-      </article>
-
-      <article class="project w4 reveal">
-        <div class="mono" data-i18n="c7.mono">09 — CLIENT PROJECT · 2025 – MAR 2026 · <span class="ac">LEAD</span></div>
-        <div class="media yt" data-id="sVBeeHizY70">
-          <img src="assets/yt_sVBeeHizY70.jpg" alt="FR dual-arm teleoperation" loading="lazy">
-          <div class="play"><i></i></div><div class="cap" data-i18n="c7.cap">WeGo YouTube · FR dual-arm teleop</div>
-        </div>
-        <div class="project-meta"><div>
-          <h3 data-i18n="c7.h">Dual-arm imitation learning for a power-utility IT company</h3>
-          <p data-i18n="c7.p">Built with a colleague: data collection, training and on-robot inference for two FR5 arms with myCobot 450 leader arms, DH AG95 grippers and custom master grippers. Delivered in March 2026 with manuals and video guides.</p>
-          <div class="chips"><span class="chip">FR5 ×2</span><span class="chip">Imitation learning</span><span class="chip">Teleoperation</span></div>
-        </div><span class="arrow">↗</span></div>
+        </div><a class="arrow" href="https://www.youtube.com/watch?v=3nASs-xmQX4" target="_blank" rel="noopener" aria-label="Watch G1 motion transfer on YouTube">↗</a></div>
       </article>
     </div>
   </div>
@@ -444,7 +467,7 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
       <div class="stack-item"><div class="mono">03 · L3</div><strong data-i18n="st3.h">INTERACTION</strong><span data-i18n="st3.p">Speech recognition, LLMs and vision for robots that talk with people, such as the docent robot.</span>
         <div class="chips"><span class="chip">Whisper</span><span class="chip">LLM · RAG</span><span class="chip">YOLO · Grounding DINO</span><span class="chip">OWL-ViT</span><span class="chip">OpenCV</span></div></div>
       <div class="stack-item"><div class="mono">04</div><strong data-i18n="st4.h">PLATFORMS</strong><span data-i18n="st4.p">Robots I have deployed on.</span>
-        <div class="chips"><span class="chip">Unitree G1 · R1 · H2</span><span class="chip">Go2 · B2</span><span class="chip">AgileX PiPER · NERO</span><span class="chip">UR5e · FR5</span><span class="chip">Inspire · Revo2 · Dex3</span><span class="chip">Jetson</span></div></div>
+        <div class="chips"><span class="chip">Unitree G1 · R1 · H2</span><span class="chip">Go2 · B2</span><span class="chip">AgileX PiPER · NERO</span><span class="chip">UR5e · UR7e · FR5</span><span class="chip">Inspire · Revo2 · Dex3</span><span class="chip">Jetson</span></div></div>
     </div>
   </div>
 </section>
@@ -454,7 +477,7 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
   <div class="container">
     <div class="section-head reveal">
       <div><div class="mono" data-i18n="map.mono">03 / Research map</div><h2 class="section-title" data-i18n="map.title">How the projects<br>connect</h2></div>
-      <p class="section-intro" data-i18n="map.intro">Most projects above cover one stage of the same pipeline: teleoperation, data, perception, policy and control. Click a stage for details.</p>
+      <p class="section-intro" data-i18n="map.intro">Most of my projects cover one stage of the same pipeline: teleoperation, data, perception, policy and control. Click a stage for details.</p>
     </div>
     <div class="map-wrap reveal">
       <div class="map" id="map">
@@ -510,7 +533,7 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
     </div>
     <div class="timeline reveal">
       <div class="t-row"><div class="year" data-i18n="j1.y">JUL 2023 —<br>PRESENT</div><div><h3 data-i18n="j1.h">Senior Researcher · AI Team Lead</h3><div class="org" data-i18n="j1.o">WeGo Robotics, Yongin, Korea</div>
-        <ul data-i18n="j1.ul"><li>Lead the 8-person AI Team in 4 cells and run its weekly project dashboard. Built its 3-month onboarding program (5 training decks, 5 video lectures) and wrote the yearly plans and R&amp;D funding proposals, including a humanoid VLA roadmap and a KEIT consortium draft.</li><li>Built WeGo Humanoid Studio, a commercial humanoid teleoperation and skill-learning product, now on version 2.0.4.</li><li>Led paid client projects in imitation learning, edge vision, swarm robotics and field-robot kits for industrial, utility and research clients.</li><li>Research on learning-based humanoid locomotion; manuscript in preparation.</li><li>Started in the Education Team: LIMO ROS 2 textbook, Go1 SLAM, human following, LIMO autonomous driving for Cheongju Technical High School.</li></ul></div><div class="type" data-i18n="j1.t">INDUSTRY</div></div>
+        <ul data-i18n="j1.ul"><li>Lead the 8-person AI Team in 4 cells and run its weekly project dashboard. Built its 3-month onboarding program (5 training decks, 5 video lectures) and wrote the yearly plans and R&amp;D funding proposals, including a humanoid VLA roadmap and a KEIT consortium draft.</li><li>Lead WeGo's robot software products: Humanoid Studio (teleoperation and skill learning, now on version 2.2), Humanoid Studio Pro (G1 whole-body), Hoofer Lab (dance video to robot motion, release in preparation), NERO Studio (two-arm VR teleoperation and training) and UR Studio (two-arm UR7e teleoperation).</li><li>Led paid client projects in imitation learning, edge vision, swarm robotics and field-robot kits for industrial, utility and research clients.</li><li>Research on learning-based humanoid locomotion; manuscript in preparation.</li><li>Started in the Education Team: LIMO ROS 2 textbook, Go1 SLAM, human following, LIMO autonomous driving for Cheongju Technical High School.</li></ul></div><div class="type" data-i18n="j1.t">INDUSTRY</div></div>
       <div class="t-row"><div class="year" data-i18n="j2.y">FEB 2022 —<br>JUL 2023</div><div><h3 data-i18n="j2.h">AIoT Researcher</h3><div class="org" data-i18n="j2.o">Hanback Electronics, Daejeon</div>
         <ul data-i18n="j2.ul"><li>ROS / ROS 2 navigation for differential, omni-wheel and car-like robots; 2D/3D SLAM and 3D mapping.</li><li>Multi-robot platoon driving with a PyQt5 GUI, ResNet-18 and YOLOv4-tiny over socket communication.</li><li>Autonomous parking, lane segmentation, AI + IMU sensor fusion, Jetson GPU clustering.</li></ul></div><div class="type" data-i18n="j2.t">INDUSTRY</div></div>
       <div class="t-row"><div class="year" data-i18n="j3.y">MAR 2020 —<br>FEB 2022</div><div><h3 data-i18n="j3.h">Graduate Research Assistant</h3><div class="org" data-i18n="j3.o">Smart Infrastructure Technology Lab, Chung-Ang University, Seoul</div>
@@ -541,7 +564,7 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
     <div class="mono" data-i18n="ct.mono">07 / Contact</div>
     <h2 data-i18n="ct.h">GET IN<br><span>TOUCH</span></h2>
     <div class="contact-bottom">
-      <div class="contact-info" data-i18n="ct.info"><b>Suleman Khan</b><br>Senior Researcher · AI Team Lead, WeGo Robotics<br>Email is the best way to reach me.</div>
+      <div class="contact-who"><img src="assets/headshot.jpg" alt="Suleman Khan" width="84" height="84" loading="lazy"><div class="contact-info" data-i18n="ct.info"><b>Suleman Khan</b><br>Senior Researcher · AI Team Lead, WeGo Robotics<br>Email is the best way to reach me.</div></div>
       <div class="contact-links">
         <a class="btn primary" href="mailto:sulemank@wego-robotics.com" data-i18n="ct.b1">Work email ↗</a>
         <a class="btn" href="mailto:khansuleman444@gmail.com" data-i18n="ct.b2">Personal email ↗</a>
@@ -562,14 +585,16 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
 <script>
 const YEARS = [
   { y:'2026', t:'AI Team Lead · humanoids & Physical AI', tk:'AI팀 리드 · 휴머노이드 & Physical AI', items:[
-    { ko:["WeGo Hoofer Lab", "댄스 영상을 휴머노이드 로봇 모션으로 변환하고 시뮬레이션 검증부터 실제 로봇 적용까지 8단계로 지원하는 소프트웨어. Unitree G1과 R1 EDU를 지원하며, 모션 검사 14가지와 교란 조건 24가지로 검증합니다. 출시 준비 중이며, 영상 속 로봇은 시뮬레이션입니다."], title:'WeGo Hoofer Lab', role:'lead', period:'Dec 2026, ongoing', yt:'hO3kCrRsZ5g', text:'Software that turns a dance video into humanoid robot motion, in eight steps from conversion through simulation checks to the real robot. Supports Unitree G1 and R1 EDU, with 14 motion checks and 24 disturbance conditions. Release in preparation; the robots in the promo video are simulated.', chips:['Video → motion','Sim validation','Unitree G1','R1 EDU'] },
+    { ko:["WeGo Humanoid Studio", "다관절 손을 갖춘 휴머노이드를 위한 원격조작·데이터 수집·스킬 학습 제품. G1 / R1 / H2와 다섯 종류의 핸드, 모션캡처 슈트와 VR 헤드셋(Meta Quest 3, PICO 4 Ultra)을 지원합니다. 현재 2.2 버전입니다."], title:'WeGo Humanoid Studio', role:'lead', period:'2026, ongoing', yt:'HyQ7y4xHsJo', text:'Teleoperation, data-collection and skill-learning product for humanoids with dexterous hands. Supports G1 / R1 / H2, five hands, motion-capture suits and VR headsets (Meta Quest 3, PICO 4 Ultra). Current version: 2.2.', chips:['Motion retargeting','VR teleop','LeRobot','ACT','Diffusion Policy','ZeroMQ API'] },
+    { ko:["WeGo Humanoid Studio Pro", "Unitree G1의 다리·허리·팔의 29개 관절과 손을 다루는 전신 원격조작 제품. 모션캡처 슈트 또는 발목 트래커를 쓰는 PICO 4 헤드셋으로 조작하고, 시뮬레이터에서 먼저 확인한 뒤 로봇에서 실행합니다."], title:'WeGo Humanoid Studio Pro', role:'lead', period:'Jul 2026, ongoing', href:'https://manuals.wego-robotics.com/studio-pro-guide-ko/', img:'studio_pro', text:'Whole-body teleoperation product for the Unitree G1: 29 joints across legs, waist and arms, plus dexterous hands. Driven by a motion-capture suit or a PICO 4 headset with ankle trackers, in the simulator first and then on the robot.', chips:['Whole-body teleop','SONIC','PICO VR','SmolVLA'] },
+    { ko:["WeGo Hoofer Lab", "댄스 영상을 휴머노이드 로봇 모션으로 변환하고 시뮬레이션 검증부터 실제 로봇 적용까지 8단계로 지원하는 소프트웨어. Unitree G1과 R1 EDU를 지원하며, 모션 검사 14가지와 교란 조건 24가지로 검증합니다. 2026년 9월 실제 G1에서 실행한 K-pop 댄스 파이프라인(댄스 1개당 사람 작업 약 3시간, GPU 약 9시간)에서 발전한 제품입니다. 출시 준비 중이며, 영상 속 로봇은 시뮬레이션입니다."], title:'WeGo Hoofer Lab', role:'lead', period:'Sep 2026, ongoing', yt:'hO3kCrRsZ5g', text:'Software that turns a dance video into humanoid robot motion, in eight steps from conversion through simulation checks to the real robot. Supports Unitree G1 and R1 EDU, with 14 motion checks and 24 disturbance conditions. It grew out of my K-pop dance pipeline, which ran on a real G1 in September 2026 with about 3 hours of human work and 9 hours of GPU time per dance. Release in preparation; the robots in the promo video are simulated.', chips:['Video → motion','Sim validation','Unitree G1','R1 EDU'] },
+    { ko:["WeGo NERO Studio", "AgileX NERO 양팔 로봇을 위한 통합 프로그램입니다. VR 헤드셋으로 양팔과 손을 원격조작하고, 카메라 3대로 시연을 기록하고, ACT·Diffusion·SmolVLA 정책을 학습해 로봇에서 실행합니다. 실행 중인 정책을 VR로 이어받아 교정 데이터를 기록할 수 있습니다."], title:'WeGo NERO Studio', role:'lead', period:'Oct 2026, ongoing', href:'https://manuals.wego-robotics.com/nero-studio-en/', img:'nero_studio', text:"One window for a two-arm AgileX NERO robot: teleoperate both arms and hands from a VR headset, record demonstrations with three cameras, train ACT, Diffusion or SmolVLA policies, and run them on the robot. The operator can take over a running policy from VR to record corrections.", chips:["VR teleop", "AgileX NERO", "LeRobot", "SmolVLA"] },
+    { ko:["WeGo UR Studio", "Universal Robots UR7e 두 대를 각각 GELLO 리더 암으로 조작하는 원격조작 소프트웨어입니다. 시작 동작은 3D 모델에서 충돌을 먼저 확인하고, 각 로봇은 250 Hz 제어 루프로 리더를 따라가며, 100 Hz 데이터 API로 관측과 행동을 기록할 수 있습니다. 고객사를 위해 개발했습니다."], title:'WeGo UR Studio', role:'lead', period:'Nov 2026', img:'ur_studio', text:"Teleoperation software for two Universal Robots UR7e arms, each driven by a GELLO leader arm. Start moves are checked for collisions on a 3D model first, each robot follows its leader through a 250 Hz control loop, and a 100 Hz data API streams observations and actions for recording. Built for a client.", chips:["UR7e ×2", "GELLO", "Data API"] },
     { ko:["RoboStage (오픈소스)", "플러그인으로 조합하는 MuJoCo 휴머노이드 시뮬레이션 플레이그라운드. Claude가 G1의 주방 미션을 계획하고 단계마다 NVIDIA Alpamayo, NVIDIA GEAR-SONIC, 파지 스킬에 맡깁니다. RoboJuDo·XPolicyLab 플러그인 포함."], title:'RoboStage (open source)', role:'lead', period:'Dec 2026', href:'https://github.com/sulemank137/robostage', vid:'robostage', text:'Humanoid simulation playground in MuJoCo built from plugins. Claude plans a G1 kitchen mission and hands each step to NVIDIA Alpamayo, NVIDIA GEAR-SONIC or a grasp skill. Includes RoboJuDo and XPolicyLab plugins.', chips:['Open source','Claude orchestration','Simulation'] },
     { ko:["Awesome Deployable Humanoid WBC (오픈소스)", "코드를 공개한 휴머노이드 전신 제어 논문을 배포 관점에서 정리한 공개 GitHub 목록. 저장소 137개마다 코드·모션 데이터 라이선스, 실제 로봇 검증, 학습 시간, 배포 파일을 논문과 README로 직접 확인했습니다."], title:'Awesome Deployable Humanoid WBC (open source)', role:'lead', period:'Dec 2026', href:'https://github.com/sulemank137/awesome-deployable-humanoid-wbc', text:'Public GitHub list of humanoid whole-body-control papers with code, judged for deployment. Each of 137 repos is hand-checked against its paper and README for code and motion-data licence, real-robot evidence, training time and deploy files.', chips:['Open source','Whole-body control','Licence audit'] },
-    { ko:["WeGo Humanoid Studio 2.0", "다관절 손을 갖춘 휴머노이드를 위한 원격조작·데이터 수집·스킬 학습 제품. G1 / R1 / H2와 네 종류의 핸드를 지원하며 2.0.4 버전을 2026년 9월 30일에 출하했습니다. Meta Quest 3 VR 원격조작 모드를 개발 중입니다."], title:'WeGo Humanoid Studio 2.0', role:'lead', period:'Jan – Oct 2026', yt:'HyQ7y4xHsJo', text:'Teleoperation, data-collection and skill-learning product for humanoids with dexterous hands. Supports G1 / R1 / H2 and four hands; version 2.0.4 shipped 30 Sep 2026; a Meta Quest 3 VR teleoperation mode is in development.', chips:['Motion retargeting','LeRobot','ACT','Diffusion Policy','ZeroMQ API'] },
-    { ko:["VDSuit를 이용한 G1 전신 제어", "모션캡처 데이터를 Unitree G1에 실시간 스트리밍하고 리타게팅, KROS를 위해 RL 컨트롤러를 sim-to-sim·sim-to-real로 검증. 이후 NVIDIA GR00T 전신 제어 파이프라인을 역설계해 안정적인 VDSuit 원격조작을 구현했습니다."], title:'G1 whole-body control with VDSuit', role:'lead', period:'Jan – Apr 2026', vid:'wbc_ui', text:"Real-time motion-capture streaming to Unitree G1 with retargeting and an RL controller tested sim-to-sim and sim-to-real for KROS. Later reverse-engineered NVIDIA's GR00T whole-body-control pipeline to run stable VDSuit teleoperation.", chips:['RL','Sim-to-real','GR00T WBC','Unitree G1'] },
+    { ko:["VDSuit를 이용한 G1 전신 제어", "모션캡처 데이터를 Unitree G1에 실시간 스트리밍하고 리타게팅, KROS를 위해 RL 컨트롤러를 sim-to-sim·sim-to-real로 검증. 이후 NVIDIA GR00T 전신 제어 파이프라인을 역설계해 안정적인 VDSuit 원격조작을 구현했습니다."], title:'G1 whole-body control with VDSuit', role:'lead', href:'https://www.youtube.com/watch?v=Km5gDLUtpM4', period:'Jan – Apr 2026', vid:'wbc_ui', text:"Real-time motion-capture streaming to Unitree G1 with retargeting and an RL controller tested sim-to-sim and sim-to-real for KROS. Later reverse-engineered NVIDIA's GR00T whole-body-control pipeline to run stable VDSuit teleoperation.", chips:['RL','Sim-to-real','GR00T WBC','Unitree G1'] },
     { ko:["다관절 손 리타게팅", "기업 연구소 고객을 위해 VD mHand Pro 글러브에서 Inspire RH56F1 핸드로 실시간 리타게팅. Humanoid Studio를 Ubuntu 24.04로 포팅하고 VDSuit 사용자 매뉴얼을 작성했습니다."], title:'Dexterous-hand retargeting', role:'lead', period:'Apr – Sep 2026', vid:'dex_hands', text:'Real-time retargeting from VD mHand Pro gloves to the Inspire RH56F1 hand for a corporate R&D client. Ported Humanoid Studio to Ubuntu 24.04 and wrote the VDSuit user manual.', chips:['Inspire RH56F1','mHand Pro','Retargeting'] },
     { ko:["G1 모션 트랜스퍼: 사람 → 시뮬레이션 → 실제 로봇", "사람의 참조 동작을 G1에 리타게팅해 시뮬레이션에서 검증한 뒤 하드웨어에서 실행. WeGo 채널에 공개했습니다."], title:'G1 motion transfer: human → simulation → real robot', role:'lead', period:'Jun 2026', yt:'3nASs-xmQX4', text:'Reference human motion retargeted to the G1, validated in simulation, then run on hardware. Published on the WeGo channel.', chips:['Retargeting','Sim validation','Unitree G1'] },
-    { ko:["AI 전용 K-pop 댄스, Real2Sim2Real", "생성 이미지를 댄스 영상으로, 다시 3D 모션으로 바꿔 G1의 29개 관절에 리타게팅. 병렬 시뮬레이션 4,096개에서 강화학습하고 다른 시뮬레이터에서 검증한 뒤 실제 로봇에서 실행. 댄스 1개당 사람 작업 약 3시간, GPU 약 9시간."], title:'AI-only K-pop dance, Real2Sim2Real', role:'lead', period:'Sep 2026', vid:'video_motion', text:"A generated image turned into a dance video, then 3D motion retargeted to the G1's 29 joints. RL in 4,096 parallel simulations, checked in a second simulator, then run on the real robot. About 3 hours of human work and 9 hours of GPU time per dance.", chips:['Video → motion','RL','Sim-to-sim','Unitree G1'] },
     { ko:["한국어 대화형 도슨트 로봇 (G1)", "한국어 안내 로봇: 자체 \"위고\" 웨이크워드, faster-whisper large-v3-turbo, Claude와 로컬 Kanana-1.5 폴백 및 사내 RAG, mink IK로 발화에 맞춘 팔 제스처. 합성 end-to-end 테스트 88/88, 한국어 입력 50개 스윕 49/50 (시뮬레이션 측정)."], title:'Korean conversational docent robot (G1)', role:'lead', period:'2026, ongoing', vid:'docent_wave', text:'Korean-speaking guide robot: custom "WeGo" wake word, faster-whisper large-v3-turbo, Claude with a local Kanana-1.5 fallback and company RAG, arm gestures synced to speech via mink IK. 88/88 on the synthetic end-to-end suite and 49/50 on a 50-input Korean sweep, measured in simulation.', chips:['STT','LLM','RAG','Wake word','mink IK'] },
     { ko:["휴머노이드 보행 학습 (연구)", "Isaac Lab에서 Unitree G1 보행을 위한 강화학습 커리큘럼 연구. 원고 준비 중이며 상세 내용은 게재 후 공개합니다."], title:'Humanoid locomotion learning (research)', role:'lead', period:'2026, ongoing', text:'Reinforcement-learning curriculum research for Unitree G1 walking in Isaac Lab. Manuscript in preparation; details after publication.', chips:['RL','Isaac Lab','Unitree G1'] },
     { ko:["RoboWorld 2026: G1 소포 뒤집기 (학습 정책)", "KINTEX RoboWorld(2026년 11월 4–7일) 팀 데모: Unitree G1이 바코드를 읽을 수 있도록 소포를 뒤집습니다. 사내 정책 WeDex-1(Diffusion Policy 구조, LeRobot)로 구동했고, Humanoid Studio로 기록한 원격조작 에피소드 1,159개(3.7시간)로 학습했습니다."], title:'RoboWorld 2026: G1 parcel flip with a learned policy', role:'lead', period:'Sep – Nov 2026', text:'Team demo at RoboWorld, KINTEX, 4–7 Nov 2026: a Unitree G1 flips parcels so their barcodes can be scanned. It ran WeDex-1, our in-house policy (Diffusion Policy architecture, LeRobot), trained on 1,159 teleoperated episodes (3.7 hours) recorded with Humanoid Studio.', chips:['Unitree G1','Diffusion Policy','LeRobot','Humanoid Studio'] },
@@ -607,9 +632,10 @@ document.getElementById('nProj').textContent = YEARS.reduce((n, y) => n + y.item
 const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function renderYears(lang){
 const ko = lang === 'ko';
-document.getElementById('years').innerHTML = YEARS.map(y => `
-  <div class="yearblock reveal">
-    <div class="ylabel"><strong>${y.y}</strong><span>${esc(ko ? y.tk : y.t)}</span><span class="mono" style="margin-top:14px">${ko ? y.items.length + '개 프로젝트' : String(y.items.length).padStart(2,'0') + ' projects'}</span></div>
+const box = document.getElementById('years'), open = [...box.querySelectorAll('details')].map(d => d.open);
+box.innerHTML = YEARS.map((y, i) => `
+  <details class="yearblock"${(open[i] ?? i === 0) ? ' open' : ''}>
+    <summary class="ylabel"><strong>${y.y}</strong><span>${esc(ko ? y.tk : y.t)}</span><span class="mono">${ko ? y.items.length + '개 프로젝트' : y.items.length + ' projects'}</span><i aria-hidden="true"></i></summary>
     <div class="rows">${y.items.map(p => `
       <div class="row">
         <div class="when">${esc(p.period)}</div>
@@ -617,13 +643,19 @@ document.getElementById('years').innerHTML = YEARS.map(y => `
           <div class="chips">${p.role ? `<span class="chip ${p.role}">${p.role==='lead'?'LEAD':'CO-DEV'}</span>` : ''}${p.chips.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div></div>
         <div class="side">${p.yt ? `<a class="thumb" href="https://www.youtube.com/watch?v=${p.yt}" target="_blank" rel="noopener" title="YouTube"><img src="assets/yt_${p.yt}.jpg" alt="" loading="lazy"></a>` : p.vid ? `<video class="thumb" muted loop playsinline preload="none" poster="assets/${p.vid}.jpg" data-autoplay><source src="assets/${p.vid}.mp4" type="video/mp4"></video>` : p.img ? `<img class="thumb" src="assets/${p.img}.jpg" alt="" loading="lazy">` : ''}</div>
       </div>`).join('')}</div>
-  </div>`).join('');
+  </details>`).join('');
 }
 
 if (location.search.includes('shot')) document.head.insertAdjacentHTML('beforeend','<style>.reveal{opacity:1!important;transform:none!important}*{animation:none!important}.hero,.contact{min-height:0!important}</style>');
 const header = document.getElementById('header');
 document.getElementById('year').textContent = new Date().getFullYear();
 window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 30));
+
+const menuBtn = document.getElementById('menuBtn');
+const setMenu = on => { header.classList.toggle('open', on); menuBtn.setAttribute('aria-expanded', on); };
+menuBtn.addEventListener('click', () => setMenu(!header.classList.contains('open')));
+document.getElementById('nav').addEventListener('click', () => setMenu(false));
+document.addEventListener('keydown', e => e.key === 'Escape' && setMenu(false));
 
 const cursor = document.getElementById('cursor');
 if (window.matchMedia('(pointer:fine)').matches) {
@@ -681,7 +713,7 @@ new ResizeObserver(buildMap).observe(mapEl); buildMap(); requestAnimationFrame(t
 nodes.forEach(n => n.addEventListener('click', () => { nodes.forEach(m => m.classList.remove('on')); n.classList.add('on'); light(n.dataset.k); note.innerHTML = LANG === 'ko' ? n.dataset.noteKo : n.dataset.note; }));
 
 // ---- i18n: English lives in the markup, Korean in KO
-const KO = {"nav.work": "작업", "nav.pubs": "논문", "nav.projects": "프로젝트", "nav.journey": "경력", "nav.contact": "연락", "nav.cta": "연락하기 ↗", "hero.eyebrow": "<span class=\"dot\"></span> 휴머노이드 · 로봇 학습 · 용인, 대한민국", "hero.copy": "<b>WeGo Robotics 선임연구원이자 AI팀 리드</b>입니다. 휴머노이드 원격조작, 모션 리타게팅, 모방학습과 강화학습을 연구하고 <b>WeGo Humanoid Studio</b> 개발을 이끌고 있습니다.", "hero.b1": "주요 작업 ↓", "hero.b2": "WeGo 유튜브 ↗", "stat1.l": "로봇 분야 경력, 2022년 2월부터 한백전자·WeGo Robotics", "stat2.l": "프로젝트 및 고객 납품, 2023 – 2026", "stat3.l": "제가 이끄는 AI팀 인원, 4개 셀", "stat4.l": "동료심사 논문, 준비 중인 원고 1편", "hero.role": "선임연구원 · AI팀 리드", "work.mono": "01 / 주요 작업", "work.title": "최근<br>작업", "work.intro": "2025–2026년 프로젝트 아홉 가지. 영상은 직접 촬영한 것이거나 제 작업을 담은 WeGo 채널 영상입니다. <b>LEAD</b>는 제가 주도한 일, <b>CO-DEV</b>는 주도한 동료와 함께 만든 일입니다.", "c1.mono": "03 — 제품 · 2026 · <span class=\"ac\">LEAD</span>", "c1.cap": "홍보 영상 · WeGo Humanoid Studio 2.0", "c1.p": "휴머노이드 원격조작, 시연 기록, 정책 학습(ACT, Diffusion)을 위한 소프트웨어입니다. VDSuit로 Unitree G1, R1, H2를 3D 미리보기와 함께 실시간 구동하고 네 종류의 다관절 손을 지원합니다. 기업 연구소 현장 설치 후 2026년 9월 30일 2.0.4 버전을 배포했습니다.", "c2.mono": "04 — 모션 트랜스퍼 · 2026 · <span class=\"ac\">LEAD</span>", "c2.cap": "WeGo 유튜브 · 사람 → 시뮬레이션 → 실제 로봇", "c2.h": "G1 모션 트랜스퍼", "c2.p": "사람의 참조 동작을 Unitree G1에 리타게팅해 시뮬레이션에서 확인한 뒤 실제 로봇에서 실행했습니다.", "c3.mono": "05 — 원격조작 · 2026 · <span class=\"ac\">LEAD</span>", "c3.cap": "랩 촬영 · VDSuit → G1 + Inspire 핸드", "c3.h": "전신 원격조작과 다관절 손 리타게팅", "c3.p": "VDSuit 모션캡처를 G1에 실시간 스트리밍하고, KROS를 위해 RL 컨트롤러를 sim-to-sim·sim-to-real로 검증했습니다. 2026년 4월에는 NVIDIA GR00T 전신 제어 파이프라인을 역설계해 실시간 원격조작을 안정화했습니다. 기업 연구소 고객을 위해 VD mHand Pro 글러브를 Inspire RH56F1 핸드에 리타게팅했습니다.", "c4.cap": "홍보 영상 · 댄스 파이프라인", "c4.h": "생성 이미지 한 장으로 만든 K-pop 댄스", "c4.p": "생성한 이미지 한 장을 10초 댄스 영상으로, 다시 3D 인체 모션으로 바꿔 G1의 29개 관절에 리타게팅했습니다. 병렬 시뮬레이션 4,096개에서 30,000회 반복 강화학습한 정책이 다른 시뮬레이터 검증 10/10을 통과한 뒤 실제 로봇에서 실행됐습니다. 댄스 1개당 사람 작업 약 3시간, GPU 약 9시간이 들었습니다.", "c5.mono": "07 — 전신 제어 · 2026", "c5.cap": "WeGo 유튜브 · G1 리타게팅 &amp; 전신 제어", "c5.h": "G1 리타게팅과 전신 제어", "c5.p": "Unitree G1에서 전신 컨트롤러와 함께 동작하는 실시간 모션 리타게팅. KRoC 2026에서 시연했습니다.", "c6.mono": "08 — 인터랙션 · 2026 · <span class=\"ac\">LEAD</span>", "c6.cap": "제스처 라이브러리 · G1 인사 동작, MuJoCo 렌더", "c6.h": "한국어 대화형 도슨트 로봇", "c6.p": "자체 \"위고\" 웨이크워드, faster-whisper large-v3-turbo 음성인식, Claude와 로컬 Kanana-1.5 폴백, 사내 문서 RAG, mink IK로 발화에 맞춘 팔 제스처로 구성됩니다. 2026년 10월 2일 시뮬레이션에서 합성 end-to-end 테스트 88/88, 한국어 입력 50개 중 49개를 통과했고 끼어들기를 0.57초 안에 감지했습니다.", "c7.mono": "09 — 고객 프로젝트 · 2025 – 2026.03 · <span class=\"ac\">LEAD</span>", "c7.cap": "WeGo 유튜브 · FR 양팔 원격조작", "c7.h": "전력 IT 기업을 위한 양팔 모방학습", "c7.p": "동료와 함께 구축: FR5 두 대, myCobot 450 리더 암, DH AG95 그리퍼, 자체 제작 마스터 그리퍼로 데이터 수집·학습·로봇 추론까지. 2026년 3월 매뉴얼, 영상 가이드와 함께 납품했습니다.", "st.mono": "02 / 기술 스택", "st.title": "기술과<br>도구", "st.intro": "실무에서 쓰는 기술을 분야별로 정리했습니다.", "st1.h": "학습", "st1.p": "VLA 모델, 모방학습, 그리고 학습에 쓰는 원격조작 데이터 파이프라인.", "st2.h": "제어", "st2.p": "휴머노이드 모션 리타게팅, 전신 제어, 강화학습.", "st3.h": "인터랙션", "st3.p": "도슨트 로봇처럼 사람과 대화하는 로봇을 위한 음성인식, LLM, 비전.", "st4.h": "플랫폼", "st4.p": "직접 배포해 본 로봇들.", "map.mono": "03 / 연구 지도", "map.title": "프로젝트들의<br>연결", "map.intro": "위 프로젝트 대부분은 원격조작, 데이터, 인지, 정책, 제어로 이어지는 하나의 파이프라인 중 한 단계를 다룹니다. 단계를 클릭하면 설명이 나옵니다.", "map.s1": "시연 데이터", "map.s2": "인지", "map.s3": "추론", "map.s4": "사람의 의도", "map.s5": "로봇의 행동", "map.s6": "파이프라인", "map.note": "<b>Physical AI.</b> 작업자가 원격조작으로 작업을 시연하면 로봇이 이를 기록하고, 기록한 데이터로 정책을 학습한 뒤 로봇이 그 정책을 실행합니다.", "pub.mono": "04 / 논문", "pub.title": "논문", "pub.intro": "로봇 학습으로 옮기기 전 구조물 건전성 모니터링과 얼굴 인식 분야에서 발표한 동료심사 논문 6편입니다. 휴머노이드 보행 원고를 준비 중입니다.", "pr.mono": "05 / WeGo Robotics에서의 작업", "pr.title": "연도별<br>전체 프로젝트", "pr.intro": "진행 보고서와 AI팀 주간 대시보드에서 정리했습니다. <b>LEAD</b>는 제가 주도한 일, <b>CO-DEV</b>는 주도한 동료와 함께 만든 일입니다. 썸네일은 해당 프로젝트의 실제 영상이나 화면이며, 고객사·미공개 작업에는 없습니다.", "j.mono": "06 / 경력", "j.title": "경력", "j.intro": "중앙대학교에서 구조물 건전성 모니터링, 한백전자에서 모바일 로봇, 이후 WeGo Robotics에서 휴머노이드 로봇 학습을 다뤘습니다.", "j1.y": "2023.07 —<br>현재", "j1.h": "선임연구원 · AI팀 리드", "j1.o": "WeGo Robotics, 용인", "j1.ul": "<li>4개 셀 8명의 AI팀을 이끌고 주간 프로젝트 대시보드를 운영합니다. 3개월 온보딩 프로그램(교육 덱 5종, 영상 강의 5편)을 만들고 연간 계획과 R&D 펀딩 제안서를 작성했습니다. 휴머노이드 VLA 로드맵과 KEIT 컨소시엄 초안 포함.</li><li>상용 휴머노이드 원격조작·스킬 학습 제품 WeGo Humanoid Studio를 구축, 현재 2.0.4 버전.</li><li>산업·공공·연구 고객을 위한 모방학습, 엣지 비전, 군집 로봇, 필드 로봇 키트 유료 프로젝트를 주도.</li><li>학습 기반 휴머노이드 보행 연구; 원고 준비 중.</li><li>교육팀에서 시작: LIMO ROS 2 교재, Go1 SLAM, 사람 추종, 청주공업고 LIMO 자율주행.</li>", "j1.t": "산업", "j2.t": "산업", "j2.y": "2022.02 —<br>2023.07", "j2.h": "AIoT 연구원", "j2.o": "한백전자, 대전", "j2.ul": "<li>차동·옴니휠·차량형 로봇의 ROS / ROS 2 내비게이션; 2D/3D SLAM과 3D 매핑.</li><li>PyQt5 GUI, ResNet-18, YOLOv4-tiny와 소켓 통신 기반 다중 로봇 군집 주행.</li><li>자동 주차, 차선 분할, AI + IMU 센서 융합, Jetson GPU 클러스터링.</li>", "j3.y": "2020.03 —<br>2022.02", "j3.h": "대학원 연구조교", "j3.o": "중앙대학교 스마트인프라기술연구실, 서울", "j3.ul": "<li>구조물 디지털 트윈을 위한 초저전력 다채널 변형률 센싱·시각화 시스템(e-paper + QR). Journal of Civil Structural Health Monitoring(2026)에 게재.</li><li>현장 데이터용 스마트폰 앱과 AWS / MySQL 클라우드 DB; 국가 공모전 수상 스마트시티 환경 센서.</li><li>한국연구재단 지원 연구; 세종대학교와 공동 연구.</li>", "j3.t": "연구", "j4.h": "공정 자동화 인턴", "j4.o": "Millat Tractors · Murree Brewery, 파키스탄", "j4.ul": "<li>산업 자동화 라인의 PLC, 컨트롤러, 센서, CNC.</li>", "j4.t": "인턴십", "edu.mono": "학력", "edu.ul": "<li><b>석사, 스마트시티공학 · 중앙대학교, 서울</b>2020 – 2022 · 평점 4.45 / 4.5 · 논문: 보 구조물 디지털 트윈을 위한 저전력 다채널 변형률 시각화 시스템</li><li><b>학사, 전기공학 · Bahria University, 이슬라마바드</b>2015 – 2019 · 은메달, Cum Laude · 졸업 프로젝트: 스마트글라스 HUD 위 CNN 얼굴 인식</li>", "rec.mono": "수상·장학", "rec.ul": "<li><b>동상 (Bronze Shield)</b>한국토지주택공사 스마트시티 공모전, 2021</li><li><b>CAYSS 장학생</b>중앙대학교 젊은 과학자 장학금</li><li><b>NRF 연구과제</b>과학기술정보통신부 · 한국연구재단</li><li><b>은메달 · 졸업 프로젝트 1위</b>Bahria University</li><li><b>노트북 어워드</b>파키스탄 총리 청년 프로그램 · IEEE BUIC 기술행사 디렉터 역임</li>", "ct.mono": "07 / 연락", "ct.h": "연락<br><span>주세요</span>", "ct.info": "<b>Suleman Khan</b><br>WeGo Robotics 선임연구원 · AI팀 리드<br>이메일로 연락 주세요.", "ct.b1": "업무 이메일 ↗", "ct.b2": "개인 이메일 ↗", "ct.b4": "유튜브 ↗", "stat1.u": "년+", "c0.mono": "02 — 오픈소스 · 2026 · <span class=\"ac\">LEAD</span>", "c0.cap": "GitHub · sulemank137/awesome-deployable-humanoid-wbc", "c0.p": "코드를 공개한 휴머노이드 전신 제어(WBC) 논문을 배포 관점에서 정리한 공개 목록입니다. 대표적인 휴머노이드 논문 목록의 WBC 섹션 논문 562편을 살펴보고, 코드 저장소 137개를 하나씩 논문과 README로 확인했습니다: 코드 라이선스, 모션 데이터 라이선스, 실제 로봇 검증, 학습 시간, 배포 파일. 2026년 12월 2일 공개.", "c8.mono": "01 — 오픈소스 · 2026 · <span class=\"ac\">LEAD</span>", "c8.cap": "GitHub · sulemank137/robostage · 시뮬레이션, 2배속", "c8.p": "로봇, 스테이지, 컨트롤러, 스킬을 플러그인으로 조합하는 MuJoCo 휴머노이드 시뮬레이션 플레이그라운드입니다. 주방 미션에서는 Claude가 Unitree G1의 작업을 계획하고 각 단계를 NVIDIA Alpamayo(내비게이션), NVIDIA GEAR-SONIC(전신 제어), 손바닥 힘 제어 파지 스킬에 맡깁니다. m6 실행에서 G1이 상자 두 개를 냉장고 앞으로 옮겨 모두 똑바로 내려놓았습니다. 플러그인으로 RoboJuDo 전신 정책과 XPolicyLab 조작 정책도 실행합니다. 2026년 12월 15일 공개."};
+const KO = {"nav.work": "작업", "nav.pubs": "논문", "nav.projects": "프로젝트", "nav.journey": "경력", "nav.contact": "연락", "nav.cta": "연락하기 ↗", "hero.eyebrow": "<span class=\"dot\"></span> 휴머노이드 · 로봇 학습 · 용인, 대한민국", "hero.copy": "<b>WeGo Robotics 선임연구원이자 AI팀 리드</b>입니다. 휴머노이드 원격조작, 모션 리타게팅, 모방학습과 강화학습을 연구하고 WeGo 로봇 소프트웨어 <b>Humanoid Studio</b>, <b>Humanoid Studio Pro</b>, <b>Hoofer Lab</b>, <b>NERO Studio</b>, <b>UR Studio</b> 개발을 이끌고 있습니다.", "hero.b1": "제품 보기 ↓", "hero.b2": "WeGo 유튜브 ↗", "stat1.l": "로봇 분야 경력, 2022년 2월부터 한백전자·WeGo Robotics", "stat2.l": "프로젝트 및 고객 납품, 2023 – 2026", "stat3.l": "제가 이끄는 AI팀 인원, 4개 셀", "stat4.l": "동료심사 논문, 준비 중인 원고 1편", "hero.role": "선임연구원 · AI팀 리드", "work.mono": "01 / 제품과 주요 작업", "work.title": "최근<br>작업", "work.intro": "제가 이끄는 WeGo 소프트웨어 제품 다섯 가지와 오픈소스·로봇 작업입니다. 전체 목록은 프로젝트 항목에 있습니다.", "c1.mono": "01 — 제품 · 2026 · <span class=\"ac\">LEAD</span>", "c1.p": "휴머노이드 원격조작, 시연 기록, 정책 학습(ACT, Diffusion)을 위한 소프트웨어입니다. 작업자는 모션캡처 슈트나 VR 헤드셋(Meta Quest 3, PICO 4 Ultra)으로 Unitree G1, R1, H2의 팔과 손을 3D 미리보기와 함께 조작합니다. 다섯 종류의 다관절 손과 개방형 ZeroMQ API를 지원하며, 현재 2.2 버전입니다.", "c2.mono": "08 — 모션 트랜스퍼 · 2026 · <span class=\"ac\">LEAD</span>", "c2.cap": "WeGo 유튜브 · 사람 → 시뮬레이션 → 실제 로봇", "c2.h": "G1 모션 트랜스퍼", "c2.p": "사람의 참조 동작을 Unitree G1에 리타게팅해 시뮬레이션에서 확인한 뒤 실제 로봇에서 실행했습니다.", "st.mono": "02 / 기술 스택", "st.title": "기술과<br>도구", "st.intro": "실무에서 쓰는 기술을 분야별로 정리했습니다.", "st1.h": "학습", "st1.p": "VLA 모델, 모방학습, 그리고 학습에 쓰는 원격조작 데이터 파이프라인.", "st2.h": "제어", "st2.p": "휴머노이드 모션 리타게팅, 전신 제어, 강화학습.", "st3.h": "인터랙션", "st3.p": "도슨트 로봇처럼 사람과 대화하는 로봇을 위한 음성인식, LLM, 비전.", "st4.h": "플랫폼", "st4.p": "직접 배포해 본 로봇들.", "map.mono": "03 / 연구 지도", "map.title": "프로젝트들의<br>연결", "map.intro": "제 프로젝트 대부분은 원격조작, 데이터, 인지, 정책, 제어로 이어지는 하나의 파이프라인 중 한 단계를 다룹니다. 단계를 클릭하면 설명이 나옵니다.", "map.s1": "시연 데이터", "map.s2": "인지", "map.s3": "추론", "map.s4": "사람의 의도", "map.s5": "로봇의 행동", "map.s6": "파이프라인", "map.note": "<b>Physical AI.</b> 작업자가 원격조작으로 작업을 시연하면 로봇이 이를 기록하고, 기록한 데이터로 정책을 학습한 뒤 로봇이 그 정책을 실행합니다.", "pub.mono": "04 / 논문", "pub.title": "논문", "pub.intro": "로봇 학습으로 옮기기 전 구조물 건전성 모니터링과 얼굴 인식 분야에서 발표한 동료심사 논문 6편입니다. 휴머노이드 보행 원고를 준비 중입니다.", "pr.mono": "05 / WeGo Robotics에서의 작업", "pr.title": "연도별<br>전체 프로젝트", "pr.intro": "진행 보고서와 AI팀 주간 대시보드에서 정리했습니다. <b>LEAD</b>는 제가 주도한 일, <b>CO-DEV</b>는 주도한 동료와 함께 만든 일입니다. 썸네일은 해당 프로젝트의 실제 영상이나 화면이며, 고객사·미공개 작업에는 없습니다.", "j.mono": "06 / 경력", "j.title": "경력", "j.intro": "중앙대학교에서 구조물 건전성 모니터링, 한백전자에서 모바일 로봇, 이후 WeGo Robotics에서 휴머노이드 로봇 학습을 다뤘습니다.", "j1.y": "2023.07 —<br>현재", "j1.h": "선임연구원 · AI팀 리드", "j1.o": "WeGo Robotics, 용인", "j1.ul": "<li>4개 셀 8명의 AI팀을 이끌고 주간 프로젝트 대시보드를 운영합니다. 3개월 온보딩 프로그램(교육 덱 5종, 영상 강의 5편)을 만들고 연간 계획과 R&D 펀딩 제안서를 작성했습니다. 휴머노이드 VLA 로드맵과 KEIT 컨소시엄 초안 포함.</li><li>WeGo 로봇 소프트웨어 제품을 이끕니다: Humanoid Studio(원격조작·스킬 학습, 현재 2.2 버전), Humanoid Studio Pro(G1 전신), Hoofer Lab(댄스 영상을 로봇 모션으로, 출시 준비 중), NERO Studio(양팔 VR 원격조작·학습), UR Studio(UR7e 양팔 원격조작).</li><li>산업·공공·연구 고객을 위한 모방학습, 엣지 비전, 군집 로봇, 필드 로봇 키트 유료 프로젝트를 주도.</li><li>학습 기반 휴머노이드 보행 연구; 원고 준비 중.</li><li>교육팀에서 시작: LIMO ROS 2 교재, Go1 SLAM, 사람 추종, 청주공업고 LIMO 자율주행.</li>", "j1.t": "산업", "j2.t": "산업", "j2.y": "2022.02 —<br>2023.07", "j2.h": "AIoT 연구원", "j2.o": "한백전자, 대전", "j2.ul": "<li>차동·옴니휠·차량형 로봇의 ROS / ROS 2 내비게이션; 2D/3D SLAM과 3D 매핑.</li><li>PyQt5 GUI, ResNet-18, YOLOv4-tiny와 소켓 통신 기반 다중 로봇 군집 주행.</li><li>자동 주차, 차선 분할, AI + IMU 센서 융합, Jetson GPU 클러스터링.</li>", "j3.y": "2020.03 —<br>2022.02", "j3.h": "대학원 연구조교", "j3.o": "중앙대학교 스마트인프라기술연구실, 서울", "j3.ul": "<li>구조물 디지털 트윈을 위한 초저전력 다채널 변형률 센싱·시각화 시스템(e-paper + QR). Journal of Civil Structural Health Monitoring(2026)에 게재.</li><li>현장 데이터용 스마트폰 앱과 AWS / MySQL 클라우드 DB; 국가 공모전 수상 스마트시티 환경 센서.</li><li>한국연구재단 지원 연구; 세종대학교와 공동 연구.</li>", "j3.t": "연구", "j4.h": "공정 자동화 인턴", "j4.o": "Millat Tractors · Murree Brewery, 파키스탄", "j4.ul": "<li>산업 자동화 라인의 PLC, 컨트롤러, 센서, CNC.</li>", "j4.t": "인턴십", "edu.mono": "학력", "edu.ul": "<li><b>석사, 스마트시티공학 · 중앙대학교, 서울</b>2020 – 2022 · 평점 4.45 / 4.5 · 논문: 보 구조물 디지털 트윈을 위한 저전력 다채널 변형률 시각화 시스템</li><li><b>학사, 전기공학 · Bahria University, 이슬라마바드</b>2015 – 2019 · 은메달, Cum Laude · 졸업 프로젝트: 스마트글라스 HUD 위 CNN 얼굴 인식</li>", "rec.mono": "수상·장학", "rec.ul": "<li><b>동상 (Bronze Shield)</b>한국토지주택공사 스마트시티 공모전, 2021</li><li><b>CAYSS 장학생</b>중앙대학교 젊은 과학자 장학금</li><li><b>NRF 연구과제</b>과학기술정보통신부 · 한국연구재단</li><li><b>은메달 · 졸업 프로젝트 1위</b>Bahria University</li><li><b>노트북 어워드</b>파키스탄 총리 청년 프로그램 · IEEE BUIC 기술행사 디렉터 역임</li>", "ct.mono": "07 / 연락", "ct.h": "연락<br><span>주세요</span>", "ct.info": "<b>Suleman Khan</b><br>WeGo Robotics 선임연구원 · AI팀 리드<br>이메일로 연락 주세요.", "ct.b1": "업무 이메일 ↗", "ct.b2": "개인 이메일 ↗", "ct.b4": "유튜브 ↗", "stat1.u": "년+", "c0.mono": "07 — 오픈소스 · 2026 · <span class=\"ac\">LEAD</span>", "c0.p": "코드를 공개한 휴머노이드 전신 제어(WBC) 논문을 배포 관점에서 정리한 공개 목록입니다. 대표적인 휴머노이드 논문 목록의 WBC 섹션 논문 562편을 살펴보고, 코드 저장소 137개를 하나씩 논문과 README로 확인했습니다: 코드 라이선스, 모션 데이터 라이선스, 실제 로봇 검증, 학습 시간, 배포 파일. 2026년 12월 2일 공개.", "c8.mono": "06 — 오픈소스 · 2026 · <span class=\"ac\">LEAD</span>", "c8.cap": "GitHub · sulemank137/robostage · 시뮬레이션, 2배속", "c8.p": "로봇, 스테이지, 컨트롤러, 스킬을 플러그인으로 조합하는 MuJoCo 휴머노이드 시뮬레이션 플레이그라운드입니다. 주방 미션에서는 Claude가 Unitree G1의 작업을 계획하고 각 단계를 NVIDIA Alpamayo(내비게이션), NVIDIA GEAR-SONIC(전신 제어), 손바닥 힘 제어 파지 스킬에 맡깁니다. m6 실행에서 G1이 상자 두 개를 냉장고 앞으로 옮겨 모두 똑바로 내려놓았습니다. 플러그인으로 RoboJuDo 전신 정책과 XPolicyLab 조작 정책도 실행합니다. 2026년 12월 15일 공개.", "nav.menu": "메뉴", "c9.mono": "03 — 제품 · 2026.12 · <span class=\"ac\">LEAD</span>", "c9.cap": "홍보 영상 · 시뮬레이션 로봇", "c9.p": "댄스 영상을 Unitree G1과 R1 EDU용 휴머노이드 로봇 모션으로 바꾸는 소프트웨어입니다. 변환부터 실제 로봇까지 8단계로 진행하며, 시뮬레이션에서 모션 검사 14가지와 교란 조건 24가지를 확인합니다. 2026년 9월 실제 G1에서 실행한 K-pop 댄스 파이프라인에서 발전한 제품이며, 출시 준비 중입니다.", "c0.tile": "<div><strong>137</strong><span>직접 확인한 코드 저장소</span></div><div><strong>562</strong><span>검토한 논문</span></div>", "g.prod": "제품", "g.other": "오픈소스와 로봇 작업", "c1.g": "사용 가이드(영문) ↗", "c10.g": "사용 가이드 ↗", "c10.mono": "02 — 제품 · 2026 · <span class=\"ac\">LEAD</span>", "c10.p": "Unitree G1 전신용 제품입니다. 다리·허리·팔의 29개 관절과 손을 다룹니다. 모션캡처 슈트나 발목 트래커를 쓰는 PICO 4 헤드셋으로 조작하고, SONIC 전신 제어기가 균형을 잡습니다. 같은 명령을 시뮬레이터에서 먼저 확인한 뒤 로봇에서 실행합니다. 데이터 기록과 ACT, Diffusion, SmolVLA 정책 학습도 지원합니다.", "c11.mono": "04 — 제품 · 2026 · <span class=\"ac\">LEAD</span>", "c12.mono": "05 — 제품 · 2026.11 · <span class=\"ac\">LEAD</span>", "c12.cap": "시뮬레이션 화면 · UR7e 두 대", "c11.p": "AgileX NERO 양팔 로봇을 위한 통합 프로그램입니다. VR 헤드셋으로 양팔과 손을 원격조작하고, 카메라 3대로 시연을 기록하고, ACT·Diffusion·SmolVLA 정책을 학습해 로봇에서 실행합니다. 실행 중인 정책을 VR로 이어받아 교정 데이터를 기록할 수 있습니다.", "c12.p": "Universal Robots UR7e 두 대를 각각 GELLO 리더 암으로 조작하는 원격조작 소프트웨어입니다. 시작 동작은 3D 모델에서 충돌을 먼저 확인하고, 각 로봇은 250 Hz 제어 루프로 리더를 따라가며, 100 Hz 데이터 API로 관측과 행동을 기록할 수 있습니다. 고객사를 위해 개발했습니다."};
 let LANG = 'en';
 const langBtn = document.getElementById('langBtn');
 function setLang(l){
@@ -693,7 +725,6 @@ function setLang(l){
     if (v !== undefined) el.innerHTML = v;
   });
   renderYears(l);
-  document.querySelectorAll('#years .reveal').forEach(el => reveal.observe(el));
   document.querySelectorAll('#years video[data-autoplay]').forEach(v => vids.observe(v));
   const on = document.querySelector('.map-node.on'); if (on) note.innerHTML = l === 'ko' ? on.dataset.noteKo : on.dataset.note;
   langBtn.textContent = l === 'ko' ? 'English' : '한국어';
